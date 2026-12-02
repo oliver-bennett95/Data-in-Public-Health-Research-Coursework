@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_sqlb1_icustays",
+  "source_file": "SQLB1_jenewong.sas",
+  "source_blob_sha": "432f2f46b70868a1305d837d3f5393b157c37d24",
+  "source_commit": "38a9872f22556947afed10abb8d3cc241169ac99",
+  "notes": "PROC SQL GROUP BY / HAVING on icustays, plus PROC PRINT. Data: 14 invented ICU stay rows in autoexec; paths repointed."
+}

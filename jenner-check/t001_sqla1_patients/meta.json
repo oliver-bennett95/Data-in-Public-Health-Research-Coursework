@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_sqla1_patients",
+  "source_file": "SQLA1_jenewong.sas",
+  "source_blob_sha": "b60824355d736388518aad29cf97c4da686d50a0",
+  "source_commit": "38a9872f22556947afed10abb8d3cc241169ac99",
+  "notes": "PROC SQL queries on the patients table (age at death, $genderf. format, CALCULATED), PROC PRINT of HIGH_AGE. Data: 12 invented patient rows in autoexec; outdir and LIBNAME repointed to the working directory, Logs/ and PDFs/ subfolders flattened."
+}

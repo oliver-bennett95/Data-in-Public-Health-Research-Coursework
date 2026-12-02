@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_sqlc2_caregiver_schedule",
+  "source_file": "SQLC2_jenewong.sas",
+  "source_blob_sha": "ce00fe70d6a427fd6e93b90fcc575d466b9d7a9d",
+  "source_commit": "38a9872f22556947afed10abb8d3cc241169ac99",
+  "notes": "Five-table PROC SQL join versus the PROC SORT/MERGE rebuild, checked with PROC COMPARE. Data: invented patients, admissions, caregivers, chartevents and d_items rows in autoexec; paths repointed."
+}

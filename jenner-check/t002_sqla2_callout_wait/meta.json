@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_sqla2_callout_wait",
+  "source_file": "SQLA2_jenewong.sas",
+  "source_blob_sha": "d4a360c26ebd4313288f9de93c5d37580dea59b5",
+  "source_commit": "38a9872f22556947afed10abb8d3cc241169ac99",
+  "notes": "PROC SQL wait-time percentages from the callout table (INTCK, CALCULATED). Data: 6 invented callout rows in autoexec; paths repointed as in the other bundles."
+}

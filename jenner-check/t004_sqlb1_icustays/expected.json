@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-02T23:58:55.459085Z",
+  "_captured_run_id": "r_3dd365a8caa748f6be8a12eaa6328072",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: Library MIMIC assigned path=..",
+    "NOTE: The data set MIMIC.ICUSTAYS has 14 observations and 4 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_sqla3_admissions",
+  "source_file": "SQLA3_jenewong.sas",
+  "source_blob_sha": "2129c673598470ee15198a730a0e58bb796fb12c",
+  "source_commit": "38a9872f22556947afed10abb8d3cc241169ac99",
+  "notes": "PROC SQL DISTINCT / COUNT DISTINCT / GROUP BY on admissions. Data: 10 invented admission rows in autoexec; paths repointed."
+}

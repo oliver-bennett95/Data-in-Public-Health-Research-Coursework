@@ -1,0 +1,46 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* Stand-in for the MIMIC tables this assignment reads from the author's shared SAS OnDemand folder;
+5             same columns, a handful of invented rows. */
+6          libname mimic ".";
+NOTE: Library MIMIC assigned path=..
+7          data mimic.patients;
+8            length gender $1;
+9            input subject_id gender $ dob :date9. dod :date9.;
+10           format dob dod date9.;
+11           datalines;
+24         ;
+25         run;
+NOTE: DATA MIMIC.PATIENTS
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: The data set MIMIC.PATIENTS has 12 observations and 4 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+26         data mimic.admissions;
+27           length admission_type $10 insurance $10 discharge_location $24;
+28           input subject_id hadm_id admittime :datetime18. admission_type $ insurance $ discharge_location & $24.;
+29           format admittime datetime18.;
+30           datalines;
+41         ;
+42         run;
+NOTE: DATA MIMIC.ADMISSIONS
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: The data set MIMIC.ADMISSIONS has 10 observations and 6 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+43
+44         %LET job = SQLC1;
+45         %LET onyen = jenewong;
+46         %LET outdir = .;
+47
+48         PROC PRINTTO LOG = "&outdir/&job._&onyen..log" NEW;
+49         RUN; *opens a log file to write to*;
+112        *closes open log file;

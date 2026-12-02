@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_sqlc1_birth_month",
+  "source_file": "SQLC1_jenewong.sas",
+  "source_blob_sha": "a31d0b6cb542f427ca40f418440be6c7aa2571bf",
+  "source_commit": "38a9872f22556947afed10abb8d3cc241169ac99",
+  "notes": "PROC SQL join of patients and admissions comparing birth and admit month with MONTH. formats. Data: invented patients and admissions rows in autoexec; paths repointed."
+}

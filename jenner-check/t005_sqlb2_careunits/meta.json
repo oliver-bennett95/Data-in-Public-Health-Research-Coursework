@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_sqlb2_careunits",
+  "source_file": "SQLB2_jenewong.sas",
+  "source_blob_sha": "c093a17cbfa7a75ab3f507826cce816c20532be0",
+  "source_commit": "38a9872f22556947afed10abb8d3cc241169ac99",
+  "notes": "PROC FREQ, PROC FORMAT, PROC SQL, PROC MEANS and PROC SORT on icustays by care unit. Data: 14 invented ICU stay rows in autoexec; paths repointed."
+}

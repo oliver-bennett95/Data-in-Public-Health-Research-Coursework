@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-12-02T23:58:58.235038Z",
+  "_captured_run_id": "r_498dbcef33964dc993a50b64ef03dc35",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: Library MIMIC assigned path=..",
+    "NOTE: The data set MIMIC.PATIENTS has 12 observations and 4 variables.",
+    "NOTE: The data set MIMIC.ADMISSIONS has 10 observations and 6 variables.",
+    "NOTE: The data set MIMIC.CAREGIVERS has 5 observations and 2 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
